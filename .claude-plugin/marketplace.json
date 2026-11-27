@@ -1,0 +1,23 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "claude-usage-bar",
+  "description": "Línea de estado con el uso de tu plan en 7 idiomas",
+  "owner": {
+    "name": "José Francisco Pérez Martos (Josefpm)"
+  },
+  "plugins": [
+    {
+      "name": "claude-usage-bar",
+      "description": "Línea de estado con el uso de tu plan (sesión, semana, franja pico, contexto y coste) en 7 idiomas. Sin gastar tokens: solo bash, jq y curl.",
+      "version": "1.0.0",
+      "author": {
+        "name": "José Francisco Pérez Martos (Josefpm)"
+      },
+      "source": "./",
+      "category": "productivity",
+      "homepage": "https://github.com/Josefpm/claude-usage-bar",
+      "tags": ["usage", "status-line", "limits", "peak", "i18n", "español"]
+    }
+  ],
+  "version": "1.0.0"
+}

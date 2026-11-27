@@ -1,0 +1,34 @@
+{
+  "manifest_version": 3,
+  "name": "Claude usage bar",
+  "short_name": "Usage bar",
+  "version": "1.0.0",
+  "description": "Barra con tu uso de Claude bajo la caja de texto: sesión, semana, franja pico y contexto. 7 idiomas.",
+  "homepage_url": "https://github.com/Josefpm/claude-usage-bar",
+  "permissions": ["storage", "notifications"],
+  "host_permissions": ["https://claude.ai/*"],
+  "background": {
+    "service_worker": "src/background.js",
+    "scripts": ["src/background.js"]
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://claude.ai/*"],
+      "js": ["src/core.js", "src/panel.js", "src/content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_title": "Claude usage bar",
+    "default_popup": "popup.html",
+    "default_icon": { "16": "icons/icon-16.png", "32": "icons/icon-32.png", "48": "icons/icon-48.png" }
+  },
+  "icons": { "16": "icons/icon-16.png", "32": "icons/icon-32.png", "48": "icons/icon-48.png", "128": "icons/icon-128.png" },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "claude-usage-bar@josefpm",
+      "strict_min_version": "121.0",
+      "data_collection_permissions": { "required": ["none"] }
+    }
+  }
+}

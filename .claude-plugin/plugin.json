@@ -1,0 +1,13 @@
+{
+  "name": "claude-usage-bar",
+  "version": "1.0.0",
+  "description": "Línea de estado con el uso de tu plan (sesión, semana, franja pico, contexto y coste) en 7 idiomas. Sin gastar tokens.",
+  "author": {
+    "name": "José Francisco Pérez Martos (Josefpm)"
+  },
+  "repository": "https://github.com/Josefpm/claude-usage-bar",
+  "license": "MIT",
+  "keywords": ["usage", "status-line", "limits", "peak", "español", "i18n"],
+  "skills": "./skills/",
+  "commands": "./commands/"
+}
